@@ -1,0 +1,35 @@
+![Econ Scholars · University of South Carolina · Darla Moore School of Business](Resources/masthead.svg)
+
+How do South Carolina students prepare for work, and where do graduates find jobs? Econ Scholars use public data to study questions about education and the state’s economy. Explore their posters, check the numbers in R, or take up a question the team left open.
+
+**[Start here for students](Getting-Started.md)** &nbsp; · &nbsp; [Download all projects](https://github.com/UofSCEcon/Econ-Scholars/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Add a project](Resources/Project-Template/README.md)
+
+## Student research
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="Projects/Career-Readiness/Results/Poster.pdf"><img src="Projects/Career-Readiness/Results/Preview.png" alt="Career readiness poster with school trends and regression results"></a>
+<h3><a href="Projects/Career-Readiness/">Career readiness in SC high schools</a></h3>
+<p>Marie Parungao, Jayden Gillette, Matthew Barber and Ryan Young</p>
+<p>Which pathways did students use to qualify as career ready? The average school readiness rate rose from <strong>58.6% to 74.5%</strong> between 2022–23 and 2025–26. Career and technical education saw the largest increase among the individual pathways.</p>
+</td>
+<td width="50%" valign="top">
+<a href="Projects/Talent-Stickiness/Results/Poster.pdf"><img src="Projects/Talent-Stickiness/Results/Preview.png" alt="Talent Stickiness poster comparing South Carolina employment by sector and graduation cohort"></a>
+<h3><a href="Projects/Talent-Stickiness/">How sticky is South Carolina’s talent?</a></h3>
+<p>Stergos Trintis</p>
+<p>How many public university graduates work in South Carolina? Among the 2001–12 graduating classes with covered jobs, <strong>65.5%</strong> worked in the state after one year and <strong>52.9%</strong> after ten. The people with covered jobs can differ across years.</p>
+</td>
+</tr>
+<tr>
+<td><a href="Projects/Career-Readiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Career-Readiness/STUDENT_GUIDE.md">Run the study</a> · <a href="Projects/Career-Readiness/Results/effects.csv">Estimates</a></td>
+<td><a href="Projects/Talent-Stickiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Talent-Stickiness/STUDENT_GUIDE.md">Run the study</a> · <a href="Projects/Talent-Stickiness/Results/Tables.xlsx">Workbook</a></td>
+</tr>
+</table>
+
+## Pick up a question
+
+- **School pathways** — Does the rise in readiness look different if you follow only schools observed in all four years? [Explore the panel](Projects/Career-Readiness/STUDENT_GUIDE.md#first-extension)
+- **Graduate employment** — How much does the answer change when you compare the same graduating classes at each horizon? [Explore the cohorts](Projects/Talent-Stickiness/STUDENT_GUIDE.md#first-extension)
+
+When citing a study, credit the researchers listed on its poster and link to the project folder. To share a specific version, open a file on GitHub and press `y` to get a permanent link.

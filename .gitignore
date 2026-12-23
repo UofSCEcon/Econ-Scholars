@@ -1,0 +1,15 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp
+.Renviron
+.env
+Rplots.pdf
+/Projects/Career-Readiness/data/
+/Projects/Career-Readiness/outputs/
+/Projects/Talent-Stickiness/raw_data/
+/Projects/Talent-Stickiness/saved_data/
+/Projects/Talent-Stickiness/poster/*.pdf
+/Projects/Talent-Stickiness/poster/*.png
+/Projects/Talent-Stickiness/poster/charts/
