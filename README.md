@@ -30,6 +30,6 @@ How do South Carolina students prepare for work, and where do graduates find job
 ## Pick up a question
 
 - **School pathways** — Does the rise in readiness look different if you follow only schools observed in all four years? [Explore the panel](Projects/Career-Readiness/STUDENT_GUIDE.md#first-extension)
-- **Graduate employment** — How much does the answer change when you compare the same graduating classes at each horizon? [Explore the cohorts](Projects/Talent-Stickiness/STUDENT_GUIDE.md#first-extension)
+- **Graduate employment** — How does South Carolina compare with neighboring states in retaining graduates? [Explore all four research ideas proposed by Stergos Trintis](Projects/Talent-Stickiness/README.md#possible-extensions).
 
 When citing a study, credit the researchers listed on its poster and link to the project folder. To share a specific version, open a file on GitHub and press `y` to get a permanent link.

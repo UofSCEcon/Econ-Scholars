@@ -25,4 +25,15 @@ The original poster rounds the second row to **62% and 53%**. The first row hold
 
 The [workbook](Results/Tables.xlsx) opens with a guide. Start with **T01 Headline**, then compare institutions and sectors. The **E** sheets use school and major earnings medians as weights. Census does not report earnings by job location, so the original poster’s upper-bound interpretation requires additional assumptions. The **O** sheets examine freshman residence and employment. Those comparisons cannot isolate a causal effect of recruiting out-of-state students.
 
-The [student guide](STUDENT_GUIDE.md) walks through the denominator, data sources and a comparison you can reproduce in R.
+## Possible extensions
+
+In the “Possible Extensions” section of his *SC Talent Stickiness* presentation notes, **Stergos Trintis** proposed four directions for future research.
+
+1. Compare South Carolina’s graduate retention rates with those of neighboring states.
+2. Break down retention rates by college major.
+3. Track people moving into South Carolina if the data allow.
+4. Expand the study to other credentials, such as associate degrees.
+
+To start with the second idea, open **T10 Majors** in the [workbook](Results/Tables.xlsx). It already reports retention by broad field of study. **T09 Feeder majors** shows which fields supply graduates to each of the four focal industries.
+
+The [student guide](STUDENT_GUIDE.md) explains the data sources and includes a practice exercise on comparing graduation cohorts.

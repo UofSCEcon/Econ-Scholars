@@ -21,13 +21,19 @@ Expect **65.5%, 56.4% and 52.9%**. Each percentage divides graduates working in 
 2. Look in `saved_data/` for the 01, 04 and 05 check logs. All three should end with `ALL CHECKS PASSED`. Check that step 01 read 1,831,620 rows and retained 9,277.
 3. Compare `saved_data/sc_tsi_tables.xlsx` with the reference workbook. Start with T01, then compare the earnings and enrollment results. See the [code guide](code/README.md) for each step. For a separate print build, see [poster instructions](poster/README.md).
 
-## First extension
+## Practice exercise
+
+Compare the two rows of **T01 Headline** to see how the choice of graduating classes affects the reported employment shares.
 
 ```r
 round(100 * (headline[2, 3:5] - headline[1, 3:5]), 1)
 ```
 
 Explain why the one-year gap is about 3.9 percentage points while the ten-year gap is zero. The pooled row includes classes through 2021 for year one, 2018 for year five and 2012 for year ten. The second row uses 2001–12 throughout. Repeat the comparison for an institution in T02.
+
+## Future research
+
+**Stergos Trintis** proposed [four research extensions in his presentation notes](README.md#possible-extensions), covering neighboring states, college majors, migration into South Carolina and additional credentials.
 
 ## Data and verification
 
