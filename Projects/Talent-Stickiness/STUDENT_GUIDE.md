@@ -11,7 +11,7 @@ Get **Talent Stickiness** and the shared guides. If you plan to submit changes a
 Install [Git](https://git-scm.com/install/) if needed. Open **Terminal** on Mac or **Git Bash** on Windows in the folder where you keep your work. Run the first line, then the second once the first succeeds.
 
 ```sh
-git clone --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Talent-Stickiness
+git clone -c merge.stat=false --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Talent-Stickiness
 git -C Econ-Talent-Stickiness sparse-checkout set --cone Projects/Talent-Stickiness Resources
 ```
 

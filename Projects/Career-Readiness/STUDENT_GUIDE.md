@@ -11,7 +11,7 @@ Get **Career Readiness** and the shared guides. If you plan to submit changes an
 Install [Git](https://git-scm.com/install/) if needed. Open **Terminal** on Mac or **Git Bash** on Windows in the folder where you keep your work. Run the first line, then the second once the first succeeds.
 
 ```sh
-git clone --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Career-Readiness
+git clone -c merge.stat=false --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Career-Readiness
 git -C Econ-Career-Readiness sparse-checkout set --cone Projects/Career-Readiness Resources
 ```
 

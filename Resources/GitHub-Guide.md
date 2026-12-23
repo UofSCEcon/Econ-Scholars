@@ -6,7 +6,7 @@ Start with the [one-time clone instructions](../Getting-Started.md#clone-the-rep
 
 ## Pull updates
 
-**Cloned one project?** A normal pull keeps your selection. You’ll see the history of both studies because they share a repository. Git’s [partial clone](https://git-scm.com/docs/git-clone) fetches file contents as needed, and [sparse checkout](https://git-scm.com/docs/git-sparse-checkout) keeps only your study and shared materials in your folder.
+**Cloned one project?** A normal pull keeps your selection. You’ll see the history of both studies because they share a repository.
 
 Save your work first. **If you cloned a fork**, open its main branch on GitHub and select **Sync fork → Update branch** if updates are available.
 
@@ -34,6 +34,13 @@ If you have a work branch, switch back to it. Use **Current Branch → Choose a 
 </details>
 
 If Git reports a conflict, keep both versions and ask a teammate to review it with you. Restart R before rerunning changed code.
+
+<details>
+<summary>How does Git keep the download small?</summary>
+
+Git’s [partial clone](https://git-scm.com/docs/git-clone) fetches file contents as needed. [Sparse checkout](https://git-scm.com/docs/git-sparse-checkout) selects your project and the shared materials. The clone command sets `merge.stat=false` in this copy only. That skips a change summary that can download files from the other study. To see recent commits for your project, run `git log -5 --oneline -- .` from its folder.
+
+</details>
 
 ### What stays on your computer
 
