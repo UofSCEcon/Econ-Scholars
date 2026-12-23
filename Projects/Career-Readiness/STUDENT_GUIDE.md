@@ -1,8 +1,20 @@
 [← Career readiness](README.md) · [R setup](../../Resources/R-Setup.md)
 
-# Reproduce the school results
+# Career readiness research guide
 
-Open **Career-Readiness.Rproj** in RStudio. The commands below assume this folder is the working directory.
+[Clone or update the repository](../../Getting-Started.md), then open **Career-Readiness.Rproj** in RStudio. The commands below assume this folder is the working directory.
+
+## Continue the study
+
+The team estimated school-level associations with year effects and clustered standard errors by school. Their [poster](Results/Poster.pdf) asks how much variation a district might explain. The new [districts.R starter](Extensions/districts.R) lets you explore the data before fitting a mixed-effects model.
+
+1. Open **Extensions/districts.R** and click **Source**. This uses base R and the bundled school data. No rebuild is needed.
+2. Check the console. In 2025–26, **264 schools** report overall readiness under **81 district labels**. The **45** groups with at least two reporting schools have an average range of **23.78 percentage points**. Each group contributes one range, from its lowest to its highest reported rate.
+3. [Create a branch](../../Resources/GitHub-Guide.md#start-your-own-work) and save a copy under **Extensions**. Change `pathway` to `"cte_readiness"` and rerun. Inspect `districts` in RStudio. Which districts have the widest ranges? How many schools are in those districts?
+
+This is a descriptive exercise. Larger groups have more chances to include an extreme value. A single school gives no comparison, so those ranges stay missing. Check district identifiers before combining years because names can change.
+
+To build a model, start with [the existing specification](scripts/regressions/10_fractional_logit.R) and the [measurement notes](docs/METHODS.md). Keep the original scripts available for comparison. [Leave a note for the next team](../../Resources/GitHub-Guide.md#handoff-note) alongside your code.
 
 ## Check a number first
 
@@ -22,7 +34,7 @@ The first row should show about 58.6% overall readiness and 19.6% CTE readiness.
 
 1. Follow [R setup](../../Resources/R-Setup.md) to install packages.
 2. Open **Run.R** and click **Source**. It copies the bundled master into `data/processed/` if missing. An existing working master takes precedence.
-3. Compare `outputs/regressions/fractional_logit/diagnostics.csv` with the [reference diagnostics](Results/diagnostics.csv). Expect 951 observations and 258 schools per full model, then 925 and 253 for the restricted sample.
+3. Check the final console message. **Run.R** compares model sample sizes and school counts with the [reference diagnostics](Results/diagnostics.csv) and all 132 estimates with [effects.csv](Results/effects.csv) to within 0.001 percentage points. Expect 951 observations and 258 schools per full model, then 925 and 253 for the restricted sample. If results differ, check [working inputs after a pull](../../Resources/GitHub-Guide.md#what-stays-on-your-computer) and inspect `outputs/regressions/fractional_logit/`.
 4. In [effects.csv](Results/effects.csv), locate the rural versus city contrast for overall readiness. The estimate falls from about 4.35 to 2.96 percentage points after the restriction. Check whether each interval includes zero.
 
 The [regression runner](scripts/regressions/run_regressions.R) calls scripts 09–11. For additional descriptive figures, source scripts 07 and 08 in [regressions](scripts/regressions/). Scripts 12 and 13 make poster graphics. The original PDF is preserved under Results.

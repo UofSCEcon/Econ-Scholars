@@ -4,7 +4,7 @@
 
 **Stergos Trintis** · Fall 2026 · Prepared for the South Carolina Department of Employment and Workforce
 
-[Read the poster](Results/Poster.pdf) · [Explore the workbook](Results/Tables.xlsx) · [Run the analysis](STUDENT_GUIDE.md) · [Code guide](code/README.md)
+[Read the poster](Results/Poster.pdf) · [Explore the workbook](Results/Tables.xlsx) · [Continue the study](STUDENT_GUIDE.md#continue-the-study) · [Run the analysis](STUDENT_GUIDE.md#build-the-workbook) · [Code guide](code/README.md)
 
 Where do graduates of South Carolina’s 12 public universities work? The Talent Stickiness Index measures the share of bachelor’s graduates with covered U.S. jobs who work in South Carolina. It records the job location. A graduate’s home address can be different.
 

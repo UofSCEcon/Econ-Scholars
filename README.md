@@ -2,7 +2,7 @@
 
 How do South Carolina students prepare for work, and where do graduates find jobs? Econ Scholars use public data to study questions about education and the state’s economy. Explore their posters, check the numbers in R, or take up a question the team left open.
 
-**[Start here for students](Getting-Started.md)** &nbsp; · &nbsp; [Download all projects](https://github.com/UofSCEcon/Econ-Scholars/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Add a project](Resources/Project-Template/README.md)
+**[Start here for students](Getting-Started.md)** &nbsp; · &nbsp; [Pull the latest code](Resources/GitHub-Guide.md#pull-updates) &nbsp; · &nbsp; [Add a project](Resources/Project-Template/README.md)
 
 ## Student research
 
@@ -27,7 +27,16 @@ How do South Carolina students prepare for work, and where do graduates find job
 </tr>
 </table>
 
-## Pick up a question
+## Continue a study
+
+[Clone this repository once](Getting-Started.md#clone-the-repository), open the study’s RStudio project and run a starter below. Both examples use data already in the repository. You can change one setting and see the result before running the full analysis.
+
+| Study | First file to try | Question to explore |
+| --- | --- | --- |
+| [Career Readiness](Projects/Career-Readiness/STUDENT_GUIDE.md#continue-the-study) | [districts.R](Projects/Career-Readiness/Extensions/districts.R) | How much do schools in the same district differ in readiness rates? |
+| [Talent Stickiness](Projects/Talent-Stickiness/STUDENT_GUIDE.md#continue-the-study) | [majors.R](Projects/Talent-Stickiness/Extensions/majors.R) | How does the share working in South Carolina vary across universities for a given major? |
+
+### Other questions from the researchers
 
 - **School pathways** — Could local industries and employer partnerships help explain why students qualify for career readiness in different ways across South Carolina? [Explore the Career Readiness team’s research questions](Projects/Career-Readiness/README.md#possible-extensions).
 - **Graduate employment** — How does South Carolina compare with neighboring states in retaining graduates? [Explore all four research ideas proposed by Stergos Trintis](Projects/Talent-Stickiness/README.md#possible-extensions).

@@ -4,7 +4,7 @@
 
 Install [R](https://cran.r-project.org/) for your operating system, then [RStudio Desktop](https://posit.co/download/rstudio-desktop/). R runs the code. RStudio puts the code, console, files and plots in one window.
 
-Open the **.Rproj** file inside the study you chose. In the Console pane, paste these lines and press Enter.
+Open the **.Rproj** file inside the study you chose. For the full analysis, paste these lines in the Console pane and press Enter. Repeat inside the other study if you plan to run both. The short [starter examples](../Getting-Started.md#run-a-small-example) use fewer packages.
 
 ```r
 packages <- read.csv("docs/packages.csv")$package

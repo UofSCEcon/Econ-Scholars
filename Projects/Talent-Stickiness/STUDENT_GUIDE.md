@@ -1,8 +1,20 @@
 [← Talent Stickiness](README.md) · [R setup](../../Resources/R-Setup.md)
 
-# Reproduce graduate employment shares
+# Talent Stickiness research guide
 
-Open **Talent-Stickiness.Rproj** in RStudio. Use the [reference workbook](Results/Tables.xlsx) to check the figures as you go.
+[Clone or update the repository](../../Getting-Started.md), then open **Talent-Stickiness.Rproj** in RStudio. Use the [reference workbook](Results/Tables.xlsx) to check the figures as you go.
+
+## Continue the study
+
+Stergos Trintis suggested [breaking down retention by major](README.md#possible-extensions). His workbook already includes statewide public university rates by field in **T10 Majors** and university-level figures in **E03 Major cells**. The new [majors.R starter](Extensions/majors.R) compares each university with the pooled rate for the same field five years after graduation.
+
+1. Run `install.packages("openxlsx")` in the R console if needed. Open **Extensions/majors.R** and click **Source**. The example uses the saved workbook directly.
+2. Check the console. For business (code `"52"`), **12 universities** appear and the combined in-state employment share is **48.5%**. The benchmark includes each university and weights by covered employment. The `gap_pp` column reports each school’s difference from the benchmark in percentage points, calculated before rounding.
+3. [Create a branch](../../Resources/GitHub-Guide.md#start-your-own-work) and save a copy under **Extensions**. Change `major` to `"09"` for communication and journalism. Keep both digits. Which universities still appear, and how did the benchmark change?
+
+The starter excludes school and major combinations with missing rates or fewer than 50 employed graduates. An absent row does not mean zero graduates stayed. Differences in job location can reflect who enrolled and where jobs were available.
+
+To trace the calculations, see `t10_majors()` in [the tables script](code/02_build_tables.R) and `e03_cells()` in [the earnings script](code/04_earnings.R). To use your rebuilt workbook, change `workbook` in your copy to `"saved_data/sc_tsi_tables.xlsx"`. [Leave a note for the next team](../../Resources/GitHub-Guide.md#handoff-note) alongside your code.
 
 ## Check a number first
 
@@ -19,7 +31,8 @@ Expect **65.5%, 56.4% and 52.9%**. Each percentage divides graduates working in 
 
 1. Close the workbook in Excel. Open **Run.R** and click **Source**. A first run extracts the public tables into `raw_data/`. If that directory exists, the script uses its files. Start from a fresh copy to restore the study inputs.
 2. Look in `saved_data/` for the 01, 04 and 05 check logs. All three should end with `ALL CHECKS PASSED`. Check that step 01 read 1,831,620 rows and retained 9,277.
-3. Compare `saved_data/sc_tsi_tables.xlsx` with the reference workbook. Start with T01, then compare the earnings and enrollment results. See the [code guide](code/README.md) for each step. For a separate print build, see [poster instructions](poster/README.md).
+3. Check the final console message. **Run.R** compares all six public university employment counts and shares in T01 with the reference workbook. Counts must match exactly and shares must agree within 0.001 percentage points. If they differ, check [working inputs after a pull](../../Resources/GitHub-Guide.md#what-stays-on-your-computer).
+4. Compare the earnings and enrollment results in `saved_data/sc_tsi_tables.xlsx` with the reference workbook separately. See the [code guide](code/README.md) for each step. For a separate print build, see [poster instructions](poster/README.md).
 
 ## Practice exercise
 
