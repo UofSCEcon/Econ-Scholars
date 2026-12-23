@@ -4,7 +4,7 @@
 
 **Marie Parungao, Jayden Gillette, Matthew Barber and Ryan Young**
 
-[Read the poster](Results/Poster.pdf) · [Continue the study](STUDENT_GUIDE.md#continue-the-study) · [Run the analysis](STUDENT_GUIDE.md#run-the-models) · [Methods and results](docs/METHODS.md) · [School data](DataSnapshot/career_readiness_master.csv)
+**[Clone this project](STUDENT_GUIDE.md#clone-this-project)** · [Read the poster](Results/Poster.pdf) · [Continue the study](STUDENT_GUIDE.md#continue-the-study) · [Run the analysis](STUDENT_GUIDE.md#run-the-models) · [Methods and results](docs/METHODS.md) · [School data](DataSnapshot/career_readiness_master.csv)
 
 South Carolina students can qualify through career and technical education (CTE), assessments, work-based learning, military aptitude testing (ASVAB) or an employability credential. Which pathways grew, and how did they vary across schools?
 

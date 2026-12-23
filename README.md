@@ -2,7 +2,7 @@
 
 How do South Carolina students prepare for work, and where do graduates find jobs? Econ Scholars use public data to study questions about education and the state’s economy. Explore their posters, check the numbers in R, or take up a question the team left open.
 
-**[Start here for students](Getting-Started.md)** &nbsp; · &nbsp; [Pull the latest code](Resources/GitHub-Guide.md#pull-updates) &nbsp; · &nbsp; [Add a project](Resources/Project-Template/README.md)
+**[Clone one project](Getting-Started.md#clone-the-repository)** &nbsp; · &nbsp; [Pull the latest code](Resources/GitHub-Guide.md#pull-updates) &nbsp; · &nbsp; [Add a project](Resources/Project-Template/README.md)
 
 ## Student research
 
@@ -22,16 +22,16 @@ How do South Carolina students prepare for work, and where do graduates find job
 </td>
 </tr>
 <tr>
-<td><a href="Projects/Career-Readiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Career-Readiness/STUDENT_GUIDE.md">Run the study</a> · <a href="Projects/Career-Readiness/Results/effects.csv">Estimates</a></td>
-<td><a href="Projects/Talent-Stickiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Talent-Stickiness/STUDENT_GUIDE.md">Run the study</a> · <a href="Projects/Talent-Stickiness/Results/Tables.xlsx">Workbook</a></td>
+<td><strong><a href="Projects/Career-Readiness/STUDENT_GUIDE.md#clone-this-project">Clone this project</a></strong> · <a href="Projects/Career-Readiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Career-Readiness/Results/effects.csv">Estimates</a></td>
+<td><strong><a href="Projects/Talent-Stickiness/STUDENT_GUIDE.md#clone-this-project">Clone this project</a></strong> · <a href="Projects/Talent-Stickiness/Results/Poster.pdf">View poster</a> · <a href="Projects/Talent-Stickiness/Results/Tables.xlsx">Workbook</a></td>
 </tr>
 </table>
 
 ## Continue a study
 
-[Clone this repository once](Getting-Started.md#clone-the-repository), open the study’s RStudio project and run a starter below. Both examples use data already in the repository. You can change one setting and see the result before running the full analysis.
+Choose **Clone this project** under a poster to get that study and the shared guides. Open its RStudio project and try the starter below. Each example runs on the saved data, so you can change one setting and see the result before running the full analysis.
 
-| Study | First file to try | Question to explore |
+| Study guide | First file to try | Question to explore |
 | --- | --- | --- |
 | [Career Readiness](Projects/Career-Readiness/STUDENT_GUIDE.md#continue-the-study) | [districts.R](Projects/Career-Readiness/Extensions/districts.R) | How much do schools in the same district differ in readiness rates? |
 | [Talent Stickiness](Projects/Talent-Stickiness/STUDENT_GUIDE.md#continue-the-study) | [majors.R](Projects/Talent-Stickiness/Extensions/majors.R) | How does the share working in South Carolina vary across universities for a given major? |

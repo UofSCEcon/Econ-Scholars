@@ -2,36 +2,38 @@
 
 # GitHub for returning students
 
-Start with the [one-time clone instructions](../Getting-Started.md#clone-the-repository). A clone keeps the files, their history and a connection to GitHub. The shared version lives on the **main** branch of [UofSCEcon/Econ-Scholars](https://github.com/UofSCEcon/Econ-Scholars).
+Start with the [one-time clone instructions](../Getting-Started.md#clone-the-repository). The shared version lives on the **main** branch of [UofSCEcon/Econ-Scholars](https://github.com/UofSCEcon/Econ-Scholars).
 
 ## Pull updates
 
-1. Save your files. Commit any work you want to keep on your own branch before switching. In GitHub Desktop, select **Econ-Scholars** and switch **Current Branch** to **main**.
-2. **If you cloned a fork**, open your fork’s main branch on GitHub first. Select **Sync fork → Update branch** if updates are available. This brings the organization’s changes into your online copy.
-3. In Desktop, click **Fetch origin** to check for changes and **Pull origin** if it appears. Check **History** for the newest commit. If Git reports a conflict, keep both versions and ask a teammate to review it with you.
-4. If you have a work branch, switch back to it. To bring the new changes into it, use **Current Branch → Choose a branch to merge**, select **main** and review the merge. Otherwise, [start a branch](#start-your-own-work) when you are ready. Restart R before rerunning changed code.
+**Cloned one project?** A normal pull keeps your selection. You’ll see the history of both studies because they share a repository. Git’s [partial clone](https://git-scm.com/docs/git-clone) fetches file contents as needed, and [sparse checkout](https://git-scm.com/docs/git-sparse-checkout) keeps only your study and shared materials in your folder.
 
-<details>
-<summary>Equivalent terminal commands</summary>
+Save your work first. **If you cloned a fork**, open its main branch on GitHub and select **Sync fork → Update branch** if updates are available.
 
-From the repository folder, check that your work is committed. If you use a fork, sync its main branch on GitHub as described above.
+Open your study’s **.Rproj** in RStudio. In the **Terminal** tab, run `git status`. If you see changes you want to keep, [commit them on your own branch](#share-your-work) before switching. Once the working tree is clean, run these commands.
 
 ```sh
-git status
 git switch main
 git pull --ff-only origin main
 ```
 
-To continue an **existing** branch, substitute your branch name below.
+To continue an **existing** branch, substitute your branch name below. If you’re starting a new question, [create a branch](#start-your-own-work) instead.
 
 ```sh
 git switch compare-school-samples
 git merge main
 ```
 
-To **start** a branch instead, run `git switch -c compare-school-samples` from the updated main branch.
+<details>
+<summary>Pull both projects in GitHub Desktop</summary>
+
+Commit your work on your branch. Select **Econ-Scholars** and switch **Current Branch** to **main**. Click **Fetch origin**, then **Pull origin** if it appears. Check **History** for the latest commit.
+
+If you have a work branch, switch back to it. Use **Current Branch → Choose a branch to merge**, select **main** and review the merge.
 
 </details>
+
+If Git reports a conflict, keep both versions and ask a teammate to review it with you. Restart R before rerunning changed code.
 
 ### What stays on your computer
 
@@ -46,13 +48,32 @@ If the snapshot changed or you need a clean comparison, move the working input l
 
 ## Start your own work
 
-On the updated **main** branch, choose **Current Branch → New Branch**. Name the branch after your question, such as `compare-school-samples`. Open your study’s **.Rproj** file. Save your new script under **Extensions/** and add a short Markdown note beside it, using the same name. Keep original posters, datasets and reference results intact.
+From the updated **main** branch, run `git switch -c compare-school-samples` in the RStudio Terminal. Choose a name that describes your question. In GitHub Desktop, use **Current Branch → New Branch**.
+
+Save your new script under **Extensions/** and add a short Markdown note beside it, using the same name. Keep original posters, datasets and reference results intact.
 
 ## Share your work
 
-1. Review the changed files in GitHub Desktop. Select your script and note. Leave out personal settings, private data, and temporary output. Write a brief summary and **Commit** to your branch.
-2. Click **Publish branch** the first time, then **Push origin** for later commits. If you lack write access to the organization, publish to your fork.
-3. Open a **pull request** proposing your branch’s changes to **UofSCEcon/Econ-Scholars → main**. A maintainer can review and merge it. Once merged, the next group receives your work when they pull main.
+Run `git status` from your study folder and check that you’re on your own branch. In the example below, replace the filenames, summary and branch name with yours. Review `git diff --staged` before committing. Leave out personal settings, private data and temporary output.
+
+```sh
+git add Extensions/school-samples.R Extensions/school-samples.md
+git diff --staged
+```
+
+```sh
+git commit -m "Compare school samples across years"
+git push -u origin compare-school-samples
+```
+
+<details>
+<summary>Commit and push with GitHub Desktop instead</summary>
+
+Select only your script and note, write a brief summary and **Commit** to your branch. Click **Publish branch** the first time, then **Push origin** for later commits.
+
+</details>
+
+Open a **pull request** on GitHub proposing your branch’s changes to **UofSCEcon/Econ-Scholars → main**. A maintainer can review and merge it. Once merged, the next group receives your work when they pull main.
 
 ### Handoff note
 

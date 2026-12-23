@@ -2,7 +2,20 @@
 
 # Career readiness research guide
 
-[Clone or update the repository](../../Getting-Started.md), then open **Career-Readiness.Rproj** in RStudio. The commands below assume this folder is the working directory.
+Already have a copy? [Pull updates](../../Resources/GitHub-Guide.md#pull-updates) and [continue the study](#continue-the-study).
+
+## Clone this project
+
+Get **Career Readiness** and the shared guides. If you plan to submit changes and lack write access, [create a fork](../../Getting-Started.md#contributing-with-a-fork) first and use its URL in the first line.
+
+Install [Git](https://git-scm.com/install/) if needed. Open **Terminal** on Mac or **Git Bash** on Windows in the folder where you keep your work. Run the first line, then the second once the first succeeds.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Career-Readiness
+git -C Econ-Career-Readiness sparse-checkout set --cone Projects/Career-Readiness Resources
+```
+
+Open `Econ-Career-Readiness/Projects/Career-Readiness/Career-Readiness.Rproj` in [RStudio](../../Resources/R-Setup.md). The commands below assume this folder is the working directory.
 
 ## Continue the study
 

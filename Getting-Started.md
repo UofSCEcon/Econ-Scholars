@@ -2,23 +2,31 @@
 
 # Continue an Econ Scholars project
 
-New to GitHub? **Clone** once to get a folder linked to GitHub. **Pull** to bring new work into that folder. If you already have a clone, [update it here](Resources/GitHub-Guide.md#pull-updates).
+**Clone** once to get a folder linked to GitHub. **Pull** to bring new work into that folder. If you already have a clone, [update it here](Resources/GitHub-Guide.md#pull-updates).
 
 ## Clone the repository
 
-1. Install [GitHub Desktop](https://desktop.github.com/) and sign in. Open [UofSCEcon/Econ-Scholars](https://github.com/UofSCEcon/Econ-Scholars). You can clone this public repository without joining the organization.
-2. If you plan to contribute and lack write access, select **Fork → Create fork** on GitHub first. Open your fork. It gives you a place to publish a branch for review.
-3. Choose **Code → Open with GitHub Desktop**, choose a local folder and click **Clone**. Keep both studies in the same folder structure.
-4. Install [R and RStudio](Resources/R-Setup.md). In the cloned folder, open **Projects**, choose a study and double-click its **.Rproj** file.
+Choose **one project** below. Copy the two commands in its guide into your terminal. Each set creates a new folder with one study’s code, data and results, plus the shared guides. You can do this without a GitHub account.
 
-Prefer a terminal? Run this once for a public copy. If you created a fork, use its HTTPS address instead.
+| Project | What you’ll study | Folder on your computer |
+| --- | --- | --- |
+| [Clone Career Readiness](Projects/Career-Readiness/STUDENT_GUIDE.md#clone-this-project) | How South Carolina high schools prepare students for work | `Econ-Career-Readiness` |
+| [Clone Talent Stickiness](Projects/Talent-Stickiness/STUDENT_GUIDE.md#clone-this-project) | Where South Carolina’s university graduates work | `Econ-Talent-Stickiness` |
 
-```sh
-git clone https://github.com/UofSCEcon/Econ-Scholars.git
-cd Econ-Scholars
-```
+Install [R and RStudio](Resources/R-Setup.md). In your new folder, open **Projects**, then the study folder, and double-click its **.Rproj** file. If you’re browsing locally, [both posters and study guides are on GitHub](https://github.com/UofSCEcon/Econ-Scholars#student-research).
 
-A [ZIP download](https://github.com/UofSCEcon/Econ-Scholars/archive/refs/heads/main.zip) is useful for a one-time look. A ZIP cannot pull updates. If you started in a ZIP, clone into a separate folder, create a branch and copy over only your new work.
+### Contributing with a fork
+
+If you plan to submit changes and lack write access, sign in to GitHub and choose **Fork → Create fork** on [Econ-Scholars](https://github.com/UofSCEcon/Econ-Scholars) first. This gives you an online copy where you can publish your work. On your fork, select **Code → HTTPS** and copy the URL. Replace just the URL in your study’s first command. Run both lines.
+
+<details>
+<summary>Get both projects with GitHub Desktop</summary>
+
+Install [GitHub Desktop](https://desktop.github.com/) and sign in. Open [Econ-Scholars](https://github.com/UofSCEcon/Econ-Scholars) or your fork. Choose **Code → Open with GitHub Desktop**, pick a local folder and click **Clone**. This downloads both studies. Open one **.Rproj** at a time.
+
+A [ZIP download](https://github.com/UofSCEcon/Econ-Scholars/archive/refs/heads/main.zip) also includes both studies. A ZIP cannot pull updates. If you started in a ZIP, clone into a separate folder, create a branch and copy over only your new work.
+
+</details>
 
 ## Run a small example
 

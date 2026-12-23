@@ -2,7 +2,20 @@
 
 # Talent Stickiness research guide
 
-[Clone or update the repository](../../Getting-Started.md), then open **Talent-Stickiness.Rproj** in RStudio. Use the [reference workbook](Results/Tables.xlsx) to check the figures as you go.
+Already have a copy? [Pull updates](../../Resources/GitHub-Guide.md#pull-updates) and [continue the study](#continue-the-study).
+
+## Clone this project
+
+Get **Talent Stickiness** and the shared guides. If you plan to submit changes and lack write access, [create a fork](../../Getting-Started.md#contributing-with-a-fork) first and use its URL in the first line.
+
+Install [Git](https://git-scm.com/install/) if needed. Open **Terminal** on Mac or **Git Bash** on Windows in the folder where you keep your work. Run the first line, then the second once the first succeeds.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/UofSCEcon/Econ-Scholars.git Econ-Talent-Stickiness
+git -C Econ-Talent-Stickiness sparse-checkout set --cone Projects/Talent-Stickiness Resources
+```
+
+Open `Econ-Talent-Stickiness/Projects/Talent-Stickiness/Talent-Stickiness.Rproj` in [RStudio](../../Resources/R-Setup.md). Use the [reference workbook](Results/Tables.xlsx) to check the figures as you go.
 
 ## Continue the study
 
