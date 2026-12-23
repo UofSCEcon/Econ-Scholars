@@ -27,15 +27,26 @@ The first row should show about 58.6% overall readiness and 19.6% CTE readiness.
 
 The [regression runner](scripts/regressions/run_regressions.R) calls scripts 09–11. For additional descriptive figures, source scripts 07 and 08 in [regressions](scripts/regressions/). Scripts 12 and 13 make poster graphics. The original PDF is preserved under Results.
 
-## First extension
+## Practice exercise
+
+Reproduce the team’s comparison from *Career Readiness Preliminary Findings*. Start with the `schools` data from the first exercise. Of the 247 schools observed in all four years, how many reported overall readiness in both the first and last years?
 
 ```r
 years <- table(schools$school_id)
 balanced <- schools[schools$school_id %in% names(years)[years == 4], ]
-rates(balanced)
+first <- subset(balanced, academic_year == "2022-23", c(school_id, overall_readiness))
+last <- subset(balanced, academic_year == "2025-26", c(school_id, overall_readiness))
+paired <- merge(first, last, by = "school_id", suffixes = c("_first", "_last"))
+change <- with(paired, overall_readiness_last - overall_readiness_first)
+sum(!is.na(change))
+round(100 * mean(change > 0, na.rm = TRUE), 1)
 ```
 
-How much of the trend remains when you restrict the panel to schools observed in every year? Check missing outcomes and changes in school identifiers before interpreting the comparison.
+You should find **243 schools** with both rates. Of those, **93.8%** reported an increase. How would you calculate the average change in percentage points across all 243 schools? Compare your answer with step 7 of [the team’s descriptive analysis](scripts/regressions/07_descriptive_trends.R).
+
+## Future research
+
+See [the team’s proposed extensions](README.md#possible-extensions) for questions about districts, local employers and changes in readiness policy. To start, check which measures are already in the school data and which would require another source.
 
 ## Rebuild from the original agencies
 
